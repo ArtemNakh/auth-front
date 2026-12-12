@@ -96,12 +96,84 @@
   background-color: rgba(5, 13, 45, 0.399);
 }
 
+.registerCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  /* ...ваші інші стилі картки... */
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.asteriskButton {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffb4b4;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease;
+}
+
+.asteriskButton:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.asteriskButton:active {
+  transform: scale(0.95);
+}
+
+.errorBox {
+  margin-top: 8px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: #ffe2e2;
+  background: rgba(220, 38, 38, 0.25);
+  border: 1px solid rgba(248, 113, 113, 0.5);
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.closeErrorButton {
+  background: transparent;
+  border: none;
+  color: #ffe2e2;
+  font-size: 18px;
+  line-height: 1;
+  padding: 0 2px;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.closeErrorButton:hover {
+  opacity: 1;
+}
+
 @media (min-width: 1280px) {
   .company {
     font-size: 80px;
     margin-top: -80px;
   }
-  .loginCard {
+  .registerCard {
     min-width: 60dvh;
     min-height: 70dvh;
     padding: 20px 50px 0px 50px;
