@@ -1,0 +1,223 @@
+.background {
+  min-width: 100%;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+
+  /* Базовий варіант (мобільний / вертикальний екран) */
+  background: radial-gradient(
+    circle at 50% 45%,
+    #0077e6 0%,
+    #0052a3 45%,
+    #011934 95%
+  );
+}
+
+.loginCard {
+  min-width: 20dvh;
+  min-height: 47dvh;
+  display: flex;
+  flex-direction: column;
+
+  padding: 5px 5px 0px 4px;
+
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.07);
+
+  border: 1px solid rgba(255, 255, 255, 0.135);
+  border-radius: 16px;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.asteriskButton {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffb4b4;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.asteriskButton:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.asteriskButton:active {
+  transform: scale(0.95);
+}
+
+.errorBox {
+  margin-top: 8px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: #ffe2e2;
+  background: rgba(220, 38, 38, 0.25);
+  border: 1px solid rgba(248, 113, 113, 0.5);
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.closeErrorButton {
+  background: transparent;
+  border: none;
+  color: #ffe2e2;
+  font-size: 18px;
+  line-height: 1;
+  padding: 0 2px;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.closeErrorButton:hover {
+  opacity: 1;
+}
+
+.company {
+  font-size: 50px;
+  margin-top: -40px;
+  color: white;
+}
+
+.title {
+  font-size: 30px;
+  margin-top: 5px;
+  color: white;
+}
+
+.group {
+  flex: 0 0 auto;
+  margin: 10px 0px 5px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.label {
+  font-size: 14px;
+  color: white;
+}
+
+.input {
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: white;
+  color: black;
+  outline: none;
+  border-radius: 4px;
+  padding: 5px 2px 5px 2px;
+
+  font-size: 16px;
+  line-height: 1.4;
+  min-height: 34px;
+}
+
+.input::placeholder {
+  color: gray;
+}
+
+.accountHint {
+  font-size: 14px;
+  margin: 2px 0px 10px 0px;
+  color: white;
+}
+
+.submit {
+  border: 1px solid rgba(11, 25, 84, 0.399);
+  border-radius: 4px;
+  background-color: rgba(11, 25, 84, 0.399);
+  color: white;
+  min-height: 38px;
+  padding: 5px 0px 5px 0px;
+
+  font-size: 16px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.submit:active {
+  background-color: rgba(5, 13, 45, 0.399);
+}
+
+@media (min-width: 1280px) {
+  .company {
+    font-size: 80px;
+    margin-top: -80px;
+  }
+
+  .loginCard {
+    min-width: 60dvh;
+    min-height: 55dvh;
+    padding: 20px 50px 0px 50px;
+  }
+
+  .asteriskButton {
+    width: 38px;
+    height: 38px;
+    font-size: 24px;
+  }
+
+  .errorBox {
+    font-size: 18px;
+    padding: 12px 16px;
+  }
+
+  .title {
+    font-size: 50px;
+    margin-top: 10px;
+  }
+
+  .group {
+    margin: 30px 0px 15px 0px;
+    gap: 15px;
+  }
+
+  .label {
+    font-size: 24px;
+  }
+
+  .input {
+    width: 100%;
+    border: 3px solid rgba(255, 255, 255, 0.35);
+    border-radius: 8px;
+    padding: 10px 4px 10px 4px;
+
+    font-size: 20px;
+  }
+
+  .accountHint {
+    font-size: 24px;
+    margin: 4px 0px 20px 0px;
+  }
+
+  .submit {
+    border: 3px;
+    border-radius: 8px;
+    min-height: 50px;
+    padding: 10px 0px 10px 0px;
+
+    font-size: 24px;
+  }
+}
