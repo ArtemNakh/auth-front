@@ -14,7 +14,7 @@ export default function RegistrationPage() {
             console.log(username, "/", login, "/", password);
           }}
         >
-          <Form className={styles.loginCard}>
+          <Form className={styles.registerCard}>
             <label htmlFor="username" className={styles.title}>
               Login
             </label>
@@ -58,7 +58,7 @@ export default function RegistrationPage() {
             </Link>
 
             <button type="submit" className={styles.submit}>
-              Sign in
+              Register
             </button>
           </Form>
         </Formik>

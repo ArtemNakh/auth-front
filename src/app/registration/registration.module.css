@@ -16,7 +16,7 @@
   );
 }
 
-.loginCard {
+.registerCard {
   min-width: 20dvh;
   min-height: 60dvh;
   display: flex;
